@@ -1,0 +1,100 @@
+{
+  "tickerText": "★ FAÇA UMA DOAÇÃO PARA APOIAR O MESHSUITE E REMOVER AS PROPAGANDAS · GITHUB SPONSORS · CLIQUE AQUI ★",
+  "sponsorUrl": "https://github.com/sponsors/forjaRPGtv",
+  "rotationMs": 30000,
+  "plans": [
+    { "group": "Assinatura Mensal (sem propagandas)", "name": "Apoiador Mensal", "price": "US$ 3/mês", "detail": "Preço de lançamento · tela limpa (PC + tablets)", "accent": "#34d399" },
+    { "group": "Divulgação Mensal no MeshSuite", "name": "Bronze (96×32)", "price": "US$ 15/mês", "detail": "Rotação 30 s · 1 quadrado no topo + vitrine", "accent": "#38bdf8" },
+    { "group": "Divulgação Mensal no MeshSuite", "name": "Prata (198×32) ⭐", "price": "US$ 35/mês", "detail": "Melhor custo-benefício · 45 s · banner duplo", "accent": "#f472b6" },
+    { "group": "Divulgação Mensal no MeshSuite", "name": "Master (300×32)", "price": "US$ 65/mês", "detail": "Destaque máximo · 60 s · banner inteiro + MASTER", "accent": "#fbbf24" }
+  ],
+  "leftSlots": [
+    {
+      "id": "forja-do-rpg",
+      "badge": "YOUTUBE OFICIAL",
+      "name": "Forja do RPG",
+      "tagline": "Canal oficial ▶",
+      "url": "https://www.youtube.com/@forja-RPG",
+      "accent": "#f43f5e"
+    },
+    {
+      "id": "sponsor-1",
+      "badge": "PATROCINADOR",
+      "name": "Espaço 01",
+      "tagline": "Sua marca aqui",
+      "url": "https://github.com/sponsors/forjaRPGtv",
+      "accent": "#22d3ee"
+    }
+  ],
+  "rightRotation": [
+    {
+      "layout": "triple",
+      "durationMs": 30000,
+      "items": [
+        {
+          "id": "sponsor-2",
+          "badge": "PATROCINADOR",
+          "name": "Espaço 02",
+          "tagline": "Apoie o MeshSuite",
+          "url": "https://github.com/sponsors/forjaRPGtv",
+          "accent": "#34d399"
+        },
+        {
+          "id": "sponsor-3",
+          "badge": "PATROCINADOR",
+          "name": "Espaço 03",
+          "tagline": "Anuncie no estúdio",
+          "url": "https://github.com/sponsors/forjaRPGtv",
+          "accent": "#f472b6"
+        },
+        {
+          "id": "sponsor-4",
+          "badge": "GITHUB SPONSORS",
+          "name": "Seja Apoiador",
+          "tagline": "Remova propagandas",
+          "url": "https://github.com/sponsors/forjaRPGtv",
+          "accent": "#fbbf24"
+        }
+      ]
+    },
+    {
+      "layout": "double",
+      "durationMs": 45000,
+      "items": [
+        {
+          "id": "sponsor-double-1",
+          "span": 2,
+          "badge": "PLANO DUPLO",
+          "name": "Patrocinador Destaque",
+          "tagline": "Banner duplo (2 espaços) · Sua marca em evidência",
+          "url": "https://github.com/sponsors/forjaRPGtv",
+          "accent": "#38bdf8"
+        },
+        {
+          "id": "sponsor-4b",
+          "span": 1,
+          "badge": "APOIE",
+          "name": "Espaço 03",
+          "tagline": "Anuncie aqui",
+          "url": "https://github.com/sponsors/forjaRPGtv",
+          "accent": "#a78bfa"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "durationMs": 60000,
+      "items": [
+        {
+          "id": "sponsor-master-1",
+          "span": 3,
+          "badge": "MASTER",
+          "name": "Patrocinador Master",
+          "tagline": "Banner inteiro exclusivo (3 espaços) · Apoie o MeshSuite",
+          "url": "https://github.com/sponsors/forjaRPGtv",
+          "accent": "#fbbf24"
+        }
+      ]
+    }
+  ]
+}
